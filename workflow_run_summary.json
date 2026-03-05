@@ -1,0 +1,29 @@
+{
+  "workflow_name": "databricks_reliability_demo",
+  "status": "success",
+  "succeeded_tasks": 4,
+  "failed_tasks": 0,
+  "skipped_tasks": 0,
+  "task_results": {
+    "bronze_ingest": {
+      "attempts": 1,
+      "status": "success",
+      "details": "Task completed"
+    },
+    "silver_transform": {
+      "attempts": 2,
+      "status": "success",
+      "details": "Task completed"
+    },
+    "quality_gate": {
+      "attempts": 1,
+      "status": "success",
+      "details": "Task completed"
+    },
+    "gold_publish": {
+      "attempts": 1,
+      "status": "success",
+      "details": "Task completed"
+    }
+  }
+}
